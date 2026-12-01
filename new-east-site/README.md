@@ -34,3 +34,7 @@ The static site is inside `new-east-site/`. GitHub Pages does not publish an arb
 3. Replace illustrative programme entries with client-confirmed details.
 4. Test desktop, mobile, keyboard use, all calendar buttons, and expandable cards.
 5. Obtain client approval of the coded variant before changing the official WordPress site.
+
+## Photos archive page
+
+The redesigned [Photos page](photos.html) preserves the three collections on the [original symposium gallery](https://www.neweastcinema.pitt.edu/photos/): May Day Parade, The Blue Blouses, and Guests, Participants, and Visitors. It includes 16 source-linked archive images, accessible photo enlargement, archive-section navigation, and responsive layouts. The photographs remain hosted on the existing Pitt site for this prototype; obtain permission and copy approved assets into the repository before production publication. The home-page Photos link now opens this page.
