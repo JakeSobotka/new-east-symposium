@@ -38,3 +38,10 @@ The static site is inside `new-east-site/`. GitHub Pages does not publish an arb
 ## Photos archive page
 
 The redesigned [Photos page](photos.html) preserves the three collections on the [original symposium gallery](https://www.neweastcinema.pitt.edu/photos/): May Day Parade, The Blue Blouses, and Guests, Participants, and Visitors. It includes 16 source-linked archive images, accessible photo enlargement, archive-section navigation, and responsive layouts. The photographs remain hosted on the existing Pitt site for this prototype; obtain permission and copy approved assets into the repository before production publication. The home-page Photos link now opens this page.
+
+## Four-page site / client review
+[Home](index.html), [Photos](photos.html), [Resources](resources.html), and [Past Symposia](past-symposia.html) are now independent pages with shared navigation and a hover/click/keyboard accessible **Cinema at Pitt** dropdown.
+
+Resources links to the Pitt film collection, bibliography, university staff/department pages, and the Center for Russian, East European & Eurasian Studies; the legacy center link is noted as potentially unavailable. Past Symposia contains 27 year cards (1999–2026, excluding 2020), search, decade filters, sort, and an Artifacts section. Historic cards lead to existing Pitt pages; some older destinations may be unavailable. Artistic placeholders in Artifacts are not original materials.
+
+All pages are prototype designs, not a replacement for the official WordPress site. Verify archive destinations, imagery rights, and client approval before publication. The WordPress child theme remains unchanged.
