@@ -21,8 +21,7 @@ function renderDay(day){
 tabs.forEach(tab=>tab.addEventListener('click',()=>renderDay(Number(tab.dataset.day))));
 document.getElementById('prevDay').addEventListener('click',()=>renderDay(selectedDay-1));
 document.getElementById('nextDay').addEventListener('click',()=>renderDay(selectedDay+1));
-document.querySelectorAll('.card-toggle').forEach(button=>button.addEventListener('click',()=>{
-  const details=button.nextElementSibling;const expanded=button.getAttribute('aria-expanded')==='true';
-  button.setAttribute('aria-expanded',String(!expanded));details.hidden=expanded;button.querySelector('span').textContent=expanded?'＋':'−';
-}));
+tabs.forEach(tab=>tab.addEventListener('click',()=>renderDay(Number(tab.dataset.day))));
+document.getElementById('prevDay').addEventListener('click',()=>renderDay(selectedDay-1));
+document.getElementById('nextDay').addEventListener('click',()=>renderDay(selectedDay+1));
 renderDay(14);
