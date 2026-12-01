@@ -4,8 +4,8 @@ const program = {
   11:{ label:'TUESDAY', events:[ ['12:30 PM','Archives and memory','Researchers discuss film preservation and access.','WORKSHOP'], ['7:00 PM','Feature screening','An evening screening followed by discussion.','SCREENING'] ] },
   12:{ label:'WEDNESDAY', events:[ ['10:00 AM','Graduate student roundtable','Emerging research on cinema of the New East.','ROUNDTABLE'], ['5:30 PM','Director conversation','A conversation about process, place, and image.','CONVERSATION'] ] },
   13:{ label:'THURSDAY', events:[ ['2:00 PM','Translation on screen','A workshop on subtitles, language, and access.','WORKSHOP'], ['6:30 PM','Special screening','A feature presentation and audience Q&A.','SCREENING'] ] },
-  14:{ label:'FRIDAY', events:[ ['10:00 AM','Film scholars roundtable','New directions in regional film studies.','ROUNDTABLE'], ['2:00 PM','Private Chronicles: Monologue','A screening and conversation with invited guests.','SCREENING'], ['6:00 PM','Memory, Place & the Moving Image','Public screening followed by a group discussion.','FEATURED'] ] },
-  15:{ label:'SATURDAY', events:[ ['11:00 AM','Closing conversation','Reflections on the week and what comes next.','DISCUSSION'], ['2:00 PM','Farewell screening','A final film selected by symposium guests.','SCREENING'] ] }
+  14:{ label:'FRIDAY', events:[ ['12:00 PM','Nikolina Gora. Epilogue','Proposed film screening (prototype content).','FILM'], ['1:40 PM','Discussion','Proposed accompanying conversation (prototype content).','DISCUSSION'] ] },
+  15:{ label:'SATURDAY', events:[ ['1:00 PM','Private Chronicles. Monologue','Proposed programme highlight (prototype content).','FILM'] ] }
 };
 const tabs = [...document.querySelectorAll('.day-tab')];
 let selectedDay = 14;
