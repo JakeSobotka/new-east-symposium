@@ -9,3 +9,7 @@ Website redesign project for the New East Film Symposium at the University of Pi
 - **[WordPress child theme](new-east-pro-child/)** — kept separate from the GitHub Pages prototype
 
 The prototype uses the requested masthead **New East Film Symposium** with **University of Pittsburgh** underneath, and incorporates Flow 6's featured programme cards. Programme information is illustrative, not a confirmed schedule.
+
+- [Resources](new-east-site/resources.html) — film, reading and campus partner links
+- [Past Symposia](new-east-site/past-symposia.html) — 27-edition searchable archive and Artifacts
+- [Cinema at Pitt dropdown](new-east-site/site-navigation.js) — shared interactive menu
