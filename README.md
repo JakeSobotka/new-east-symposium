@@ -13,3 +13,5 @@ The prototype uses the requested masthead **New East Film Symposium** with **Uni
 - [Resources](new-east-site/resources.html) — film, reading and campus partner links
 - [Past Symposia](new-east-site/past-symposia.html) — 27-edition searchable archive and Artifacts
 - [Cinema at Pitt dropdown](new-east-site/site-navigation.js) — shared interactive menu
+
+- [Original New East logo](new-east-site/assets/NES-logo.jpg) and shared footer with Instagram and YouTube links are included on every page.
