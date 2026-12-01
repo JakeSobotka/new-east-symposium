@@ -45,3 +45,10 @@ The redesigned [Photos page](photos.html) preserves the three collections on the
 Resources links to the Pitt film collection, bibliography, university staff/department pages, and the Center for Russian, East European & Eurasian Studies; the legacy center link is noted as potentially unavailable. Past Symposia contains 27 year cards (1999–2026, excluding 2020), search, decade filters, sort, and an Artifacts section. Historic cards lead to existing Pitt pages; some older destinations may be unavailable. Artistic placeholders in Artifacts are not original materials.
 
 All pages are prototype designs, not a replacement for the official WordPress site. Verify archive destinations, imagery rights, and client approval before publication. The WordPress child theme remains unchanged.
+
+## Shared footer and branding
+All four pages now use the original client-provided `assets/NES-logo.jpg`, referenced by the common `site-footer.css`. The footer has direct Instagram and YouTube links:
+- https://www.instagram.com/neweastsymposium/
+- https://www.youtube.com/@neweastsymposium-f8e
+
+The logo was provided directly by the project team. Confirm the social accounts are still active before sending the public link.
