@@ -6,7 +6,8 @@
   <meta name="description" content="New East Film Symposium — contemporary and historical cinema from Russia, Eastern Europe, and Central Asia." />
   <title>New East Film Symposium</title>
   <link rel="stylesheet" href="styles.css" />
-</head>
+<link rel="stylesheet" href="site-navigation.css" />
+<script defer src="site-navigation.js"></script></head>
 <body>
   <header class="site-header" id="home">
     <a class="site-brand" href="#home" aria-label="New East Film Symposium, University of Pittsburgh — home">
@@ -14,12 +15,19 @@
       <span class="site-brand-affiliation">University of Pittsburgh</span>
     </a>
     <nav class="main-nav" aria-label="Main navigation">
-      <a class="active" href="#home" aria-current="page">Home</a>
-      <a href="photos.html">Photos</a>
-      <a href="#resources">Resources</a>
-      <a href="#about">Cinema at Pitt</a>
-      <a href="#history">Past symposia</a>
-    </nav>
+ <a href="index.html#home" class="active" aria-current="page">Home</a>
+ <a href="photos.html">Photos</a>
+ <a href="resources.html">Resources</a>
+ <div class="rs-dropdown" id="rs-cinema-dropdown">
+  <button type="button" class="rs-dropdown-toggle" aria-haspopup="true" aria-expanded="false" aria-controls="rs-cinema-menu">Cinema at Pitt <span aria-hidden="true" class="rs-chevron">⌄</span></button>
+  <div class="rs-menu" id="rs-cinema-menu">
+   <span class="rs-menu-heading">FILM CULTURE AT PITT</span>
+   <a href="https://www.screenshot.pitt.edu/" target="_blank" rel="noopener noreferrer"><strong>SCREENSHOT: ASIA</strong><small>Asian and Asian American film programming</small><span aria-hidden="true">↗</span></a>
+   <a href="https://www.global.pitt.edu/esc/events/2026-european-union-film-festival" target="_blank" rel="noopener noreferrer"><strong>European Union Film Festival</strong><small>Europe's Moving Images · 2026 festival archive</small><span aria-hidden="true">↗</span></a>
+  </div>
+ </div>
+ <a href="past-symposia.html">Past symposia</a>
+</nav>
   </header>
 
   <div class="ticker" aria-label="Symposium information">
