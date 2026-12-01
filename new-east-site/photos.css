@@ -5,7 +5,7 @@
 .photos-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.93fr);min-height:610px;background:var(--archive-mint)}
 .photos-hero-copy{padding:clamp(36px,5.2vw,78px) clamp(24px,6.5vw,98px) 34px;display:flex;flex-direction:column;min-width:0}
 .photos-eyebrow,.photos-hero-bottom,.archive-index-label,.archive-label,.archive-lede>p:first-child,.photo-card figcaption,.photo-view,.hero-image-tag,.hero-image-corner,.archive-source a,.lightbox-toolbar,.lightbox-footer{font-family:"DM Mono",monospace}
-.photos-eyebrow{font-size:11px;line-height:1.6;letter-spacing:.12em;color:#286c39;margin:0 0:30px;}
+.photos-eyebrow{font-size:11px;line-height:1.6;letter-spacing:.12em;color:#286c39;margin:0;}
 .photos-eyebrow{margin-bottom:26px}
 .photos-hero h1{font:400 clamp(76px,9vw,150px)/.87 Anton,Impact,sans-serif;letter-spacing:-.028em;color:var(--archive-ink);margin:0}
 .photos-hero h1 em{font-style:normal;color:#36864b}
