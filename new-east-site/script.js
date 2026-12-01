@@ -21,7 +21,59 @@ function renderDay(day){
 tabs.forEach(tab=>tab.addEventListener('click',()=>renderDay(Number(tab.dataset.day))));
 document.getElementById('prevDay').addEventListener('click',()=>renderDay(selectedDay-1));
 document.getElementById('nextDay').addEventListener('click',()=>renderDay(selectedDay+1));
-tabs.forEach(tab=>tab.addEventListener('click',()=>renderDay(Number(tab.dataset.day))));
-document.getElementById('prevDay').addEventListener('click',()=>renderDay(selectedDay-1));
-document.getElementById('nextDay').addEventListener('click',()=>renderDay(selectedDay+1));
 renderDay(14);
+// Hover previews a card; clicking its button pins the details open.
+// Clicking again closes it, including while the pointer is still hovering.
+// This keeps mouse, touch, and keyboard behavior consistent.
+document.querySelectorAll('.info-card').forEach(card => {
+  const button = card.querySelector('.card-toggle');
+  const details = card.querySelector('.card-details');
+  if (!button || !details) return;
+
+  let pinned = false;
+  let hovering = false;
+  let hoverDismissed = false;
+  const canHover = window.matchMedia('(hover: hover)').matches;
+
+  function renderCard() {
+    const open = pinned || (hovering && !hoverDismissed);
+    card.classList.toggle('is-open', open);
+    button.setAttribute('aria-expanded', String(open));
+    details.setAttribute('aria-hidden', String(!open));
+  }
+
+  card.addEventListener('pointerenter', event => {
+    if (canHover && (event.pointerType === 'mouse' || event.pointerType === 'pen')) {
+      hovering = true;
+      renderCard();
+    }
+  });
+
+  card.addEventListener('pointerleave', () => {
+    hovering = false;
+    hoverDismissed = false;
+    renderCard();
+  });
+
+  button.addEventListener('click', () => {
+    if (pinned) {
+      pinned = false;
+      hoverDismissed = true;
+    } else {
+      pinned = true;
+      hoverDismissed = false;
+    }
+    renderCard();
+  });
+
+  button.addEventListener('keydown', event => {
+    if (event.key === 'Escape') {
+      pinned = false;
+      hoverDismissed = true;
+      renderCard();
+    }
+  });
+
+  renderCard();
+});
+
