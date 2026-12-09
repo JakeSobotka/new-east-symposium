@@ -1,9 +1,0 @@
-.DS_Store
-Thumbs.db
-.env
-.env.*
-node_modules/
-.wp-env/
-*.sql
-*.sql.gz
-wp-config.php
