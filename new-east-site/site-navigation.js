@@ -16,8 +16,9 @@ document.querySelectorAll('.rs-dropdown').forEach(drop => {
     }
   });
   drop.addEventListener('pointerleave', () => {
+    const wasOpen = open();
     hovering = false; dismissed = false;
-    if (drop.contains(document.activeElement) && document.activeElement !== toggle && open()) pinned = true;
+    if (wasOpen && drop.contains(document.activeElement) && document.activeElement !== toggle) pinned = true;
     render();
   });
   toggle.addEventListener('click', () => {
