@@ -10,8 +10,8 @@ let lastTrigger = null;
 function showPhoto(index) {
   currentIndex = (index + photoLinks.length) % photoLinks.length;
   const item = photoLinks[currentIndex];
-  largeImage.src = item.dataset.full;
   largeImage.alt = item.dataset.label;
+  largeImage.src = item.dataset.full;
   position.textContent = `PHOTO ${String(currentIndex+1).padStart(2,"0")} / ${photoLinks.length}`;
   caption.textContent = item.dataset.label;
 }
@@ -23,6 +23,12 @@ if (dialog && typeof dialog.showModal === "function") {
     dialog.showModal();
     closeButton.focus();
   }));
+  largeImage.addEventListener("error", () => {
+    if (!dialog.open) return;
+    largeImage.removeAttribute("src");
+    largeImage.alt = "Original archival image unavailable";
+    caption.textContent = `${photoLinks[currentIndex].dataset.label} — original image unavailable from the source site.`;
+  });
   closeButton.addEventListener("click", () => dialog.close());
   document.getElementById("lightbox-prev").addEventListener("click", () => showPhoto(currentIndex-1));
   document.getElementById("lightbox-next").addEventListener("click", () => showPhoto(currentIndex+1));
@@ -39,9 +45,15 @@ if (dialog && typeof dialog.showModal === "function") {
   });
 }
 document.querySelectorAll(".photo-card img[data-fallback]").forEach(img => {
-  img.addEventListener("error", () => {
-    if (img.dataset.fallbackUsed) return;
-    img.dataset.fallbackUsed = "true";
-    img.src = img.dataset.fallback;
-  });
+  function unavailable() {
+    if (img.dataset.unavailable) return;
+    img.dataset.unavailable = "true";
+    img.hidden = true;
+    const notice = document.createElement("span");
+    notice.className = "photo-unavailable";
+    notice.textContent = "Original photo unavailable";
+    img.parentElement.appendChild(notice);
+  }
+  img.addEventListener("error", unavailable);
+  if (img.complete && !img.naturalWidth) unavailable();
 });

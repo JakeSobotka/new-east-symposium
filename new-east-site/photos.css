@@ -109,3 +109,7 @@
  .photo-card,.photo-link img,.photo-view{transition:none}
  .photo-card:hover{transform:none}
 }
+
+/* Do not display unrelated photos when an original archive image cannot load. */
+.photo-link img[hidden]{display:none}
+.photo-unavailable{position:absolute;inset:0;display:grid;place-content:center;text-align:center;padding:20px;color:#153d26;font-size:13px;font-weight:700;pointer-events:none}

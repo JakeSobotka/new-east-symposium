@@ -4,7 +4,7 @@
 .rs-dropdown-toggle:hover,.rs-dropdown-toggle:focus-visible,.rs-dropdown.rs-is-open .rs-dropdown-toggle{background:#123c26;color:#fff}
 .rs-chevron{font-size:14px;margin-left:7px}
 .rs-menu{position:absolute;top:100%;left:50%;transform:translateX(-50%);width:min(340px,92vw);background:#fff;border:1px solid #abc5b0;box-shadow:0 12px 32px rgba(13,39,21,.18);padding:13px;display:none;z-index:120}
-.rs-dropdown:hover .rs-menu,.rs-dropdown:focus-within .rs-menu,.rs-dropdown.rs-is-open .rs-menu{display:block}
+.rs-dropdown:not(.rs-enhanced):hover .rs-menu,.rs-dropdown:not(.rs-enhanced):focus-within .rs-menu,.rs-dropdown.rs-is-open .rs-menu{display:block}
 .rs-menu-heading{font:500 10px 'DM Mono',monospace;color:#36864b;letter-spacing:.09em;display:block;padding:6px 8px 12px;border-bottom:1px solid #e0ebe0}
 .main-nav .rs-menu a{border:0!important;background:#fff!important;color:#143b26!important;display:grid;grid-template-columns:1fr auto;gap:4px 10px;padding:13px 8px!important;text-decoration:none;white-space:normal;font-size:12px;line-height:1.4}
 .rs-menu a+a{border-top:1px solid #dce8dc!important}
