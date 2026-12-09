@@ -36,7 +36,7 @@
   archive.querySelectorAll('[data-pr-scroll]').forEach(link=>link.addEventListener('click',ev=>{
     const target=archive.querySelector(link.getAttribute('href'));
     if(!target)return;
-    ev.preventDefault();target.scrollIntoView({behavior:'smooth',block:'start'});
+    ev.preventDefault();target.scrollIntoView({behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});
   }));
   render();
 })();

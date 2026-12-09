@@ -15,6 +15,8 @@ function renderDay(day){
   tabs.forEach(tab=>{const active=Number(tab.dataset.day)===selectedDay;tab.classList.toggle('selected',active);tab.setAttribute('aria-selected',String(active));});
   document.getElementById('dayLabel').textContent=data.label;
   document.getElementById('dayNumber').textContent=`${selectedDay} MAY`;
+  document.getElementById('prevDay').disabled = selectedDay === 9;
+  document.getElementById('nextDay').disabled = selectedDay === 15;
   document.getElementById('eventCount').textContent=`${data.events.length} events`;
   document.getElementById('eventList').innerHTML=data.events.map(([time,title,description,type])=>`<article class="event-row"><div class="event-time">${time}</div><div><h4>${title}</h4><p>${description}</p></div><div class="event-type">${type}</div></article>`).join('');
 }
